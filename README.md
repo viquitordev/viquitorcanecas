@@ -18,6 +18,7 @@ As pastas dizem **o que a imagem é**, nunca **onde ela será usada**. Shopee, T
 | `marca/` | Logo, fundos e identidade visual |
 | `scripts/` | Script que gera o índice de URLs |
 | `urls/` | Índice gerado pela automação. Não editar à mão |
+| `.github/workflows/` | Automação que roda o script a cada envio e salva o índice |
 
 Nova coleção ou campanha? Basta criar a pasta e colocar os arquivos. O índice acompanha sozinho.
 
@@ -34,11 +35,19 @@ Cada linha do `urls/index.csv` traz três formas da mesma URL:
 
 | Coluna | Formato | Quando usar |
 |---|---|---|
-| `url_pages` | `https://viquitordev.github.io/viquitorcanecas/<pasta>/<arquivo>` | Padrão. Exige o GitHub Pages ligado (configuração única abaixo) |
-| `url_raw` | `https://raw.githubusercontent.com/viquitordev/viquitorcanecas/main/<pasta>/<arquivo>` | Funciona assim que o repositório é público |
-| `url_cdn` | `https://cdn.jsdelivr.net/gh/viquitordev/viquitorcanecas@main/<pasta>/<arquivo>` | Alternativa com cache |
+| `url_raw` | `https://raw.githubusercontent.com/viquitordev/viquitorcanecas/main/<pasta>/<arquivo>` | **Padrão**, usada nas planilhas da Shopee. Abre só enquanto o repositório está público |
+| `url_pages` | `https://viquitordev.github.io/viquitorcanecas/<pasta>/<arquivo>` | Não usada hoje. Exige o GitHub Pages ligado, o que no plano gratuito pede repositório público o tempo todo |
+| `url_cdn` | `https://cdn.jsdelivr.net/gh/viquitordev/viquitorcanecas@main/<pasta>/<arquivo>` | Não usada hoje. Só funciona com repositório público e guarda cópia em cache |
 
 O CSV usa `;` como separador e abre direto no Excel. A coluna `avisos` aponta nomes fora do padrão e imagens acima de 2 MB.
+
+## Privacidade
+
+O repositório fica **privado**. Ele só fica **público** durante o envio de uma planilha à Shopee, por 30 a 60 minutos, e volta a privado em seguida (Settings > General > Danger Zone > Change visibility).
+
+Não existe URL que abra só para a Shopee: enquanto o repositório está público, qualquer pessoa com o endereço vê e baixa todos os arquivos. Por isso ele guarda apenas as fotos 1080x1080 que já aparecem nos anúncios, nunca arquivos de impressão nem artes em alta resolução.
+
+O plano supõe que a Shopee guarda a própria cópia de cada foto no cadastro. O teste com 2 anúncios confirma isso: depois de voltar o repositório a privado, as fotos têm de continuar nos anúncios.
 
 ## Regras para os arquivos
 
@@ -49,10 +58,8 @@ O CSV usa `;` como separador e abre direto no Excel. A coluna `avisos` aponta no
 - **Anúncios:** a Shopee não aceita a mesma imagem em dois anúncios. Mantenha uma foto por anúncio e confira a regra de cada canal.
 - **Tamanho do repositório:** o GitHub recomenda ficar abaixo de 1 GB. Acompanhe em Settings.
 
-## Configuração única (primeira vez)
+## Automação do índice
 
-1. Primeiro envio: no GitHub Desktop, **Commit to main** e depois **Push origin** (leva alguns minutos por causa das fotos).
-2. No site do GitHub, confirme que o repositório é **público** (Settings > General > Danger Zone > Change visibility). Sem isso, as URLs não abrem para os canais de venda.
-3. Em **Add file > Create new file**, use o nome `.github/workflows/update-urls.yml`, cole o conteúdo do arquivo de automação e faça o commit.
-4. Em **Settings > Pages > Build and deployment**, em *Source* escolha **Deploy from a branch**, branch **main**, pasta **/ (root)** e salve.
-5. Em **Actions**, confirme que o fluxo "Atualizar índice de URLs" rodou com sucesso.
+A automação (`.github/workflows/update-urls.yml`) já vem no repositório e funciona com ele privado. Ela roda a cada push na `main` e grava `urls/index.csv`. O GitHub Pages não é necessário.
+
+Em **Actions**, confira se o fluxo "Atualizar índice de URLs" rodou com sucesso. Para rodar de novo sem enviar fotos, abra o fluxo e clique em **Run workflow**.

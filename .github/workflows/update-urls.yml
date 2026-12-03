@@ -1,0 +1,40 @@
+# Regera urls/index.csv a cada envio para a main e salva o resultado no repositório.
+name: Atualizar índice de URLs
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "urls/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Uma execução por vez, para dois envios seguidos não disputarem o mesmo commit.
+concurrency:
+  group: update-urls
+  cancel-in-progress: false
+
+jobs:
+  update-index:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v5
+
+      - name: Gerar urls/index.csv
+        run: python3 scripts/generate_urls.py
+
+      - name: Salvar o índice, se mudou
+        run: |
+          git add urls/index.csv
+          if git diff --cached --quiet; then
+            echo "Índice sem mudanças."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Atualiza índice de URLs"
+          git pull --rebase origin main
+          git push origin HEAD:main
