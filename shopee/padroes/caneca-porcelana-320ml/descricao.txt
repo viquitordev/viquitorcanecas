@@ -1,0 +1,68 @@
+{{emoji}} {{CHAMADA}} – {{NOME_ARTE}} {{emoji}}
+
+Arte nº {{numero}} do nosso {{catalogo}}.
+
+{{texto_arte}} Na Viquitor Canecas, cada caneca é confeccionada com carinho, com acabamento brilhante, cores vivas e alta durabilidade.
+
+
+🎁 COMO FUNCIONA
+
+1. Faça seu pedido: escolha a quantidade desejada e finalize a compra.
+
+{{passo_2}}
+
+3. Produção e envio: sua caneca é confeccionada sob encomenda e postada com total segurança.
+
+Gostou de outra arte? Temos {{total_artes}} opções no {{catalogo_minusculo}}. Chame a gente no chat!
+
+
+📋 FICHA TÉCNICA / ESPECIFICAÇÕES DO PRODUTO
+
+- Marca: Livesub (Garantia de qualidade premium no mercado de sublimação)
+
+- Material: Porcelana de Alta Qualidade
+
+- Cor: Branca Clássica (Ideal para destacar qualquer tipo de estampa)
+
+- Capacidade de Volume: 320 ml
+
+- Estampa: Arte nº {{numero}} – {{nome_arte}}
+
+- Conteúdo: 1 caneca com a arte aplicada
+
+- País de Origem: Brasil
+
+- Tipo de Garantia: {{garantia_texto}}
+
+
+🔥 FUNCIONALIDADES EXCLUSIVAS
+
+Resistente ao Calor: Pode ser levada ao forno de micro-ondas com total segurança para aquecer sua bebida favorita.
+
+Seguro na Geladeira: Suporta baixas temperaturas sem trincar ou danificar o material (Evite congeladores).
+
+
+🌟 POR QUE ESCOLHER A VIQUITOR CANECAS?
+
+- Sublimação Premium: Não é adesivo! A estampa é fundida diretamente na porcelana através de alta temperatura, o que significa que ela não desbota, não descasca e mantém o brilho original por anos.
+
+- Embalagem Ultra Segura: Nós sabemos que porcelana é um material delicado. Por isso, seu produto é embalado com diversas camadas de plástico bolha e acomodado em uma caixa de proteção super resistente, garantindo que ele chegue impecável à sua casa.
+
+- Atendimento Humanizado: Estamos sempre disponíveis no chat para tirar qualquer dúvida.
+
+
+⏳ PRAZO DE CONFECÇÃO (SOB ENCOMENDA)
+
+Por se tratar de um produto confeccionado sob encomenda, o prazo de confecção e postagem é de 3 a 4 dias. Depois da postagem, o prazo de entrega depende do frete escolhido e do seu endereço. Cuidamos de cada detalhe com muito carinho para garantir o padrão de excelência que você merece!
+
+
+🧼 DICAS E CUIDADOS DE CONSERVAÇÃO
+
+• Ao lavar, utilize sempre o lado macio da esponja (lado amarelo).
+
+• Evite o uso de palha de aço ou produtos de limpeza altamente abrasivos.
+
+• Evite quedas ou impactos fortes.
+
+
+Restou alguma dúvida? Não hesite em nos chamar no chat! {{despedida}} 🛒❤️
