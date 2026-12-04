@@ -1,6 +1,6 @@
 // Preenche a especificação dos rascunhos na Ferramenta dos Atributos da Shopee
 // (seller.shopee.com.br/portal/tools/list/unpublished), só na página aberta.
-// Modelo v11 (histórico das versões em shopee/script-atributos/HISTORICO.md).
+// Modelo v11.1 (histórico das versões em shopee/script-atributos/HISTORICO.md).
 //
 // GERADO para a coleção natal-2026 (NAT26, 136 artes) por shopee/ferramentas/gerar-script-atributos.js.
 // Não edite este arquivo: mude shopee/colecoes/natal-2026/colecao.json ou o padrão e gere de novo.
@@ -34,7 +34,7 @@
 
 (async () => {
   // ===== Configuração gerada de shopee/padroes/caneca-porcelana-320ml/padrao.json e shopee/colecoes/natal-2026/colecao.json =====
-  const VERSAO_SCRIPT = "v11";
+  const VERSAO_SCRIPT = "v11.1";
   const COLECAO = "natal-2026";
   // Só mexe nos anúncios cujo SKU começa com estes prefixos (os de outras coleções ficam como estão).
   const PREFIXOS_SKU = ["NAT26"];
@@ -254,7 +254,7 @@
     resposta = prompt("Memória apagada. Quantos anúncios desta página o script deve preencher?", "1");
   }
   // "refazer" limpa cada campo antes de colocar o valor combinado (no 1º anúncio da rodada, que o "Sim" da
-  // Shopee espalha pela página; nos outros, confere e limpa a Estampa e os campos de texto).
+  // Shopee espalha pela página; nos outros, só limpa e refaz a Estampa e confere o resto sem cliques).
   const REFAZER = /^\s*refaz/i.test(resposta || "");
   if (REFAZER) resposta = resposta.replace(/^\s*refaz\w*\s*/i, "") || "tudo";
   const LIMITE = /^\s*(tud|tod)/i.test(resposta || "") ? Infinity : Number(resposta) || 0;
@@ -865,7 +865,7 @@
 
       if (texto !== undefined) {
         const unidadeAntes = unidadeAtual(l);
-        if (REFAZER) {
+        if (REFAZER && (!USAR_LOTE || primeiroDaRodada)) {
           const inp0 = l.querySelector("input.eds-input__input");
           if (inp0 && inp0.value) { escrever(inp0, ""); inp0.dispatchEvent(new Event("change", { bubbles: true })); await espera(200); linha.refeitos.push(campo); }
         }

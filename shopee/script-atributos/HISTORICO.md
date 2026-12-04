@@ -6,6 +6,7 @@ Ao mudar o modelo: suba o número na linha `// Modelo vN`, registre a mudança a
 
 | Versão | Data | O que mudou |
 |---|---|---|
+| v11.1 | 04/12/2026 | Modo `refazer` mais rápido: os campos de texto (Tamanho Do Pacote) só são limpos no 1º anúncio da rodada, porque o "Sim" da Shopee já os espalha pela página. Nos outros anúncios, só a Estampa é limpa e refeita. |
 | v11 | 04/12/2026 | Tamanho Do Pacote: a unidade (ML) é escolhida na lista que abre fora da linha do campo, e a unidade é conferida mesmo quando o número já está certo. Se não der para escolher ML, o número é apagado (nunca fica 320 L). Modo `refazer` (ou `refazer 20`): limpa os campos e coloca de novo os valores combinados; no 1º anúncio da rodada limpa todos, e o "Sim" da Shopee espalha pela página; nos outros, limpa a Estampa e os campos de texto e confere o resto. |
 | v10 | 04/12/2026 | Modelo genérico: a configuração (marca, campos, estampas por SKU) vem do `padrao.json` e do `colecao.json`. Só mexe nos SKUs do prefixo da coleção; os de outras coleções aparecem no relatório como "fora da coleção". Relatório mostra a versão e a coleção. |
 | v9 | 04/12/2026 | Antes de parar num campo com problema, limpa o campo e refaz do zero (lista primeiro, depois "Adicionar item"), até 2 vezes. Botão vermelho fixo "⏹ Parar script". |
