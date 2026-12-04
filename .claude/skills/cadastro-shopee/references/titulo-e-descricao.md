@@ -37,7 +37,6 @@ O modelo fica em `shopee/padroes/<padrao>/descricao.txt` e tem 10 seções:
 | `{{texto_arte}}` | `texto` da arte; se não houver, `texto` do contexto | O Papai Noel é a cara do Natal! … |
 | `{{passo_2}}` | `passo_2_com_foto` se o contexto tem `"foto": true`, senão `passo_2_sem_foto` | 2. Envie a sua foto … |
 | `{{total_artes}}` | quantidade de artes da coleção | 136 |
-| `{{garantia_texto}}` | `textos.garantia_texto` do padrão | 3 dias de garantia a partir do recebimento |
 | `{{despedida}}` | `textos.despedida` da coleção (padrão "Boas compras!") | Boas compras e um Feliz Natal! |
 | `{{sku}}`, `{{contexto}}` | calculados | NAT26-002, Papai Noel |
 

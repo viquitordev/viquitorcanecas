@@ -59,4 +59,4 @@ Depois de gerar:
 
 ## Conferência feita com Natal 2026
 
-A planilha gerada pelo `gerar-planilha.js` para NAT26-003 a 136 foi comparada célula a célula com a planilha enviada à Shopee em 03/12/2026 (`shopee-natal-2026-134-anuncios-003-a-136-garantia-3-dias.xlsx`). As 3.350 células são iguais em valor, tipo e estilo.
+A planilha gerada pelo `gerar-planilha.js` para NAT26-003 a 136 foi comparada célula a célula com a planilha enviada à Shopee em 03/12/2026 (`shopee-natal-2026-134-anuncios-003-a-136-garantia-3-dias.xlsx`). As 3.350 células eram iguais em valor, tipo e estilo. Depois disso, a linha "Tipo de Garantia" saiu do modelo da descrição (decisão de 04/12/2026); por isso, uma planilha gerada hoje difere da enviada só nessa linha.

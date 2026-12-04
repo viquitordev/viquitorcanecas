@@ -54,7 +54,7 @@ As ferramentas gravam o arquivo com uma arte por linha. Ao editar à mão, mante
 
 - `padrao.json`:
   - `titulo`: modelo do título;
-  - `textos`: variáveis padrão, como `garantia_texto`, `passo_2_com_foto` e `passo_2_sem_foto`;
+  - `textos`: variáveis padrão, como `passo_2_com_foto` e `passo_2_sem_foto`;
   - `fotos`: sufixo e coluna de cada foto;
   - `planilha`: modelo, aba, primeira linha, colunas da arte e `constantes` por chave de coluna;
   - `atributos`: tudo o que o script de atributos usa.

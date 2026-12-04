@@ -36,6 +36,6 @@ A Shopee só libera para esta loja o modelo `basic`. Ele não tem colunas de esp
 
 ## Pendências e decisões em aberto
 
-- As descrições dizem "3 dias de garantia a partir do recebimento" (`garantia_texto` no padrão), mas os atributos estão como "Sem garantia" (decisão de 04/12/2026, "inicialmente"). Se o usuário mudar a garantia, alinhe os dois.
+- Garantia (decisão de 04/12/2026): "Sem garantia" nos atributos (a Shopee não aceita 3 dias; o mínimo da lista é 10) e nenhuma linha de garantia na descrição. As descrições de Natal 2026 já enviadas ainda dizem "3 dias de garantia" e só mudam editando na Shopee (não reenviar planilha).
 - BPA Free: o script pergunta. Só marque "Sim" se o fornecedor confirmar.
 - "Especificações inválidas" apareceu em alguns rascunhos de Natal depois de salvar. O principal suspeito era o Tamanho Do Pacote em 320 L, corrigido no script v11 para 320 ML. Se o aviso continuar depois do `refazer` e de "Salvar todos", peça ao usuário o HTML do anúncio com o aviso.

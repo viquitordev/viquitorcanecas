@@ -32,8 +32,6 @@ Gostou de outra arte? Temos {{total_artes}} opções no {{catalogo_minusculo}}. 
 
 - País de Origem: Brasil
 
-- Tipo de Garantia: {{garantia_texto}}
-
 
 🔥 FUNCIONALIDADES EXCLUSIVAS
 

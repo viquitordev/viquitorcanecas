@@ -46,4 +46,4 @@ Rode os comandos na raiz do repositório. É preciso o Node 18 ou mais novo.
 - **Não toca na Shopee.** A planilha é enviada por você, e o script roda só quando você cola no Console. Ele nunca salva, publica nem troca de página.
 - **Confere antes.** Antes de gerar a planilha, o `validar-colecao.js` confere títulos, descrições, estampas, fotos (até 2 MB, mínimo 500x500, formato real) e URLs.
 
-A planilha gerada para Natal 2026 (NAT26-003 a 136) é idêntica, célula por célula, à que foi enviada à Shopee em 03/12/2026.
+A planilha gerada para Natal 2026 (NAT26-003 a 136) foi conferida célula por célula com a que foi enviada à Shopee em 03/12/2026. Depois, a linha de garantia saiu da descrição, e essa é a única diferença hoje.
