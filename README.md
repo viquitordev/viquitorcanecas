@@ -17,10 +17,15 @@ As pastas dizem **o que a imagem é**, nunca **onde ela será usada**. Shopee, T
 | `social/` | Posts, capas e stories (uma pasta por campanha, ex.: `social/natal-2026/`) |
 | `marca/` | Logo, fundos e identidade visual |
 | `scripts/` | Script que gera o índice de URLs |
+| `shopee/` | Cadastro na Shopee: coleções (`colecao.json`), padrões de produto, modelo da planilha, ferramentas e script de atributos. Ver [`shopee/README.md`](shopee/README.md) |
+| `.claude/skills/cadastro-shopee/` | Habilidade do Claude Code com o fluxo completo e as regras do cadastro |
+| `entrada/` | Fotos novas antes de numerar (fora do git) |
 | `urls/` | Índice gerado pela automação. Não editar à mão |
 | `.github/workflows/` | Automação que roda o script a cada envio e salva o índice |
 
 Nova coleção ou campanha? Basta criar a pasta e colocar os arquivos. O índice acompanha sozinho.
+
+Para uma coleção que vai para a Shopee, use o fluxo de [`shopee/README.md`](shopee/README.md): ele numera as fotos no padrão `PREFIXO-NNN-1-capa.png` / `-2-exibicao.png`, gera a planilha de cadastro em massa e o script de atributos.
 
 ## Como adicionar fotos (dia a dia)
 

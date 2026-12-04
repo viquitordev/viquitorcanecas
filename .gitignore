@@ -2,3 +2,7 @@
 Thumbs.db
 desktop.ini
 *.tmp
+
+# Cadastro na Shopee: fotos novas antes de numerar e planilhas geradas (não versionar)
+entrada/
+shopee/saida/
