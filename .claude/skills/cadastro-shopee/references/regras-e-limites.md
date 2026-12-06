@@ -34,6 +34,8 @@ A Shopee só libera para esta loja o modelo `basic`. Ele não tem colunas de esp
 - o atacado e o vídeo são configurados à mão;
 - a marca (Livesub) é escolhida pelo script. A planilha não tem coluna de marca.
 
+O **Editar em Massa** (Produtos > Ferramentas em massa, conferido em 06/12/2026) também não tem modelo de especificação. Ele oferece Informações básicas (nome, descrição), Informações de vendas (preço, estoque, GTIN), Informação de Envio (peso e caixa), Prazo de Postagem, Mídia (imagens), Informações Fiscais, Anatel, Compatibilidade e Anvisa. O filtro só lista produtos "Publicado e/ou esgotado" ou "Inativo", então ele não alcança os rascunhos que acabaram de subir pela planilha. Serve para corrigir em massa anúncios já publicados (por exemplo, a caixa de envio ou a descrição) sem apagar nem reenviar.
+
 ## Pendências e decisões em aberto
 
 - Garantia (decisão de 04/12/2026): "Sem garantia" nos atributos (a Shopee não aceita 3 dias; o mínimo da lista é 10) e nenhuma linha de garantia na descrição. As descrições de Natal 2026 já enviadas ainda dizem "3 dias de garantia" e só mudam editando na Shopee (não reenviar planilha).
