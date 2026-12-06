@@ -29,9 +29,9 @@
       "ps_price": 34.99,
       "ps_stock": 8,
       "ps_weight": 0.35,
-      "ps_length": 20,
-      "ps_width": 15,
-      "ps_height": 15,
+      "ps_length": 15,
+      "ps_width": 12,
+      "ps_height": 12,
       "channel_id.90006": "Ligado",
       "ps_product_pre_order_dts": 4,
       "ps_invoice_ncm": "69111010",
@@ -48,7 +48,7 @@
     },
     "notas": [
       "ps_category 101240 = Casa e Decoração > Louça > Copos e Taças.",
-      "channel_id.90006 = Correios. ps_product_pre_order_dts = prazo de postagem (encomenda), em dias.",
+      "Caixa de envio (cm): 15 x 12 x 12, corrigida pelo usuário em 06/12/2026 (antes 20 x 15 x 15). channel_id.90006 = Correios. ps_product_pre_order_dts = prazo de postagem (encomenda), em dias.",
       "Fora da planilha básica (fazer na Shopee): atacado 10 a 20 un. por R$ 34,50 e 21+ por R$ 33,99; vídeo; especificação (script de atributos)."
     ]
   },
