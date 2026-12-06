@@ -36,7 +36,7 @@ Cuidados:
 | `ps_sku_parent_short` | SKU |
 | `ps_item_cover_image` | URL da capa (`-1-capa`) |
 | `ps_item_image_1` | URL da exibição (`-2-exibicao`) |
-| demais | `padrao.json` > `planilha.constantes` (categoria 101240, preço 34,99, estoque 8, peso 0,35 kg, caixa 15x12x12 cm, Correios "Ligado", prazo 4, NCM 69111010, CFOP 5102/6102, CEST 1400700 e outros) |
+| demais | `padrao.json` > `planilha.constantes` (categoria 101240, preço 34,99, estoque 8, peso 0,35 kg, caixa 17x12x11 cm, Correios "Ligado", prazo 4, NCM 69111010, CFOP 5102/6102, CEST 1400700 e outros) |
 
 Comandos:
 
