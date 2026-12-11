@@ -6,6 +6,8 @@ on:
     branches: [main]
     paths-ignore:
       - "urls/**"
+      - "shopee/**"
+      - ".claude/**"
   workflow_dispatch:
 
 permissions:

@@ -1,0 +1,93 @@
+{
+  "id": "caneca-porcelana-320ml",
+  "descricao_do_padrao": "Caneca branca de porcelana, 320 ml, sublimada sob encomenda. Valores copiados do anúncio de referência https://shopee.com.br/product/1722547641/58262136244/ e das decisões do cadastro de Natal 2026.",
+  "titulo": "{{tipo_titulo}} {{nome_arte}} - Porcelana 320ml",
+  "descricao_arquivo": "descricao.txt",
+  "textos": {
+    "tipo_titulo": "Caneca",
+    "chamada": "Caneca Personalizada",
+    "emoji": "☕",
+    "despedida": "Boas compras!",
+    "passo_2_sem_foto": "2. Dúvidas sobre a arte? Se precisar combinar algum detalhe, é só chamar a gente pelo chat da Shopee.",
+    "passo_2_com_foto": "2. Envie a sua foto: assim que a compra for confirmada, chame a gente pelo chat da Shopee e envie a foto que deseja usar (de preferência em boa resolução). Vamos montar a prévia para você aprovar."
+  },
+  "fotos": [
+    { "sufixo": "1-capa", "coluna": "ps_item_cover_image", "o_que_e": "Capa: a caneca com a arte aplicada (mockup), 1080x1080." },
+    { "sufixo": "2-exibicao", "coluna": "ps_item_image_1", "o_que_e": "Foto 1: a arte em exibição (arte plana ou outro ângulo), 1080x1080." }
+  ],
+  "planilha": {
+    "modelo": "shopee/modelos/planilha-basica-shopee.xlsx",
+    "aba": "Modelo",
+    "primeira_linha": 7,
+    "colunas_da_arte": {
+      "titulo": "ps_product_name",
+      "descricao": "ps_product_description",
+      "sku": "ps_sku_parent_short"
+    },
+    "constantes": {
+      "ps_category": "101240",
+      "ps_price": 34.99,
+      "ps_stock": 8,
+      "ps_weight": 0.35,
+      "ps_length": 17,
+      "ps_width": 12,
+      "ps_height": 11,
+      "channel_id.90006": "Ligado",
+      "ps_product_pre_order_dts": 4,
+      "ps_invoice_ncm": "69111010",
+      "ps_invoice_cfop_same": "5102",
+      "ps_invoice_cfop_diff": "6102",
+      "ps_invoice_origin": "0 - Nacional, exceto as indicadas nos códigos 3, 4, 5 e 8",
+      "ps_invoice_csosn": "400 - Não tributada pelo Simples Nacional",
+      "ps_invoice_cest": "1400700",
+      "ps_invoice_measure_unit": "UN (UNIDADE)",
+      "ps_pis_cofins_cst_default": "49 - Outras Operações de Saída",
+      "ps_federal_state_taxes_default": 0,
+      "ps_operation_type_default": "2 - Fabricante",
+      "sl_label_product_is_grouped_item": "No"
+    },
+    "notas": [
+      "ps_category 101240 = Casa e Decoração > Louça > Copos e Taças.",
+      "Caixa de envio (cm): 17 x 12 x 11 (comprimento 16,5-17, largura 11,5, altura 10,7-11,5, arredondados para cima), corrigida pelo usuário em 06/12/2026 (antes 20 x 15 x 15). channel_id.90006 = Correios. ps_product_pre_order_dts = prazo de postagem (encomenda), em dias.",
+      "Fora da planilha básica (fazer na Shopee): atacado 10 a 20 un. por R$ 34,50 e 21+ por R$ 33,99; vídeo; especificação (script de atributos)."
+    ]
+  },
+  "atributos": {
+    "marca": "Livesub",
+    "valores_errados": ["bobbie goods", "cartoon figures"],
+    "errados_no_material": ["plástico"],
+    "so_valores_da_tabela": true,
+    "usar_lote": true,
+    "memoria": "viquitor-atributos-shopee",
+    "estampas_que_ja_existem_na_shopee": ["Watercolor", "Letters", "Xadrez / Quadriculada"],
+    "campos": [
+      { "campo": "País de Origem", "valores": [["Brasil"]] },
+      { "nota": "Decisão do usuário (04/12/2026): \"Sem garantia\" nos dois campos, valores da lista. \"fixo\" passa por cima das escolhas guardadas e troca o que estiver diferente nos anúncios.",
+        "campo": "Duração da Garantia", "valores": [["Sem garantia"]], "novo": false, "fixo": true },
+      { "campo": "Tipo de Garantia", "valores": [["Sem garantia"]], "novo": false, "fixo": true },
+      { "campo": "Funcionalidades", "valores": [
+        ["Resistente ao calor"],
+        ["Seguro na geladeira", "Seguro para geladeira"],
+        ["Seguro para micro-ondas", "Próprio para micro-ondas", "Pode ir ao micro-ondas", "Micro-ondas"]
+      ] },
+      { "campo": "Material", "valores": [["Porcelana"]] },
+      { "nota": "Estampa vem da coleção: os valores de cada arte (campo \"estampas\" do colecao.json). \"estampa_padrao\" da coleção só entra se o SKU não estiver na tabela.",
+        "campo": "Estampa", "porSku": true },
+      { "campo": "Estilo", "valores": [["Personalizado", "Personalizada"]] },
+      { "nota": "Só 320 ml, nunca 320 litros. \"fixo\" ignora a escolha guardada e, como o campo é de várias escolhas, tira qualquer outro valor (como 320L).",
+        "campo": "Capacidade de Volume", "valores": [["320ml", "320 ml"]], "fixo": true },
+      { "campo": "Coleção de Antiguidade", "valores": [["Não"]] },
+      { "campo": "Tipos de Copos, Canecas e Taças", "valores": [["Canecas", "Caneca"]] },
+      { "campo": "Tipo de Copo", "valores": [["Caneca", "Canecas"]] },
+      { "campo": "Número de Pedaços", "valores": [["1"]] },
+      { "campo": "Produto personalizado", "valores": [["Sim"]] },
+      { "campo": "Quantidade por Pacote", "valores": [["1"]] },
+      { "campo": "BPA Free", "perguntar": true, "novo": false,
+        "ajuda": "BPA Free = livre de BPA (bisfenol A, substância de alguns plásticos e vernizes). Só escolha Sim se o fornecedor confirmar; na dúvida, clique em Pular." },
+      { "campo": "Cup/Saucer Type", "valores": [["Caneca sem pires", "Somente xícara", "Cup only", "Cup Only", "Sem pires"]] },
+      { "campo": "Quantidade da embalagem", "texto": "1" },
+      { "nota": "A unidade ML é escolhida de propósito na lista ao lado: só aparecer escrita na tela pode não bastar.",
+        "campo": "Tamanho Do Pacote", "texto": "320", "unidade": "ML" }
+    ]
+  }
+}

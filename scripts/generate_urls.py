@@ -16,7 +16,7 @@ from urllib.parse import quote
 MEDIA_EXTENSIONS = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".mp4"}
 
 # Pastas do repositório que nunca entram no índice.
-IGNORED_FOLDERS = {".git", ".github", "scripts", "urls"}
+IGNORED_FOLDERS = {".git", ".github", ".claude", "scripts", "urls", "shopee", "entrada"}
 
 # Limite de tamanho de imagem aceito pela Shopee (2 MB).
 SHOPEE_MAX_BYTES = 2 * 1024 * 1024
